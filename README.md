@@ -11,9 +11,11 @@
 
 ## 安装
 
-1. 打开 Chrome，访问 `chrome://extensions/`
-2. 开启右上角「开发者模式」
-3. 点击「加载已解压的扩展程序」，选择本项目目录
+1. 前往 [Releases](https://github.com/27Aaron/processon-md-exporter/releases) 下载最新版本的 `.zip` 文件
+2. 解压下载的文件
+3. 打开 Chrome，访问 `chrome://extensions/`
+4. 开启右上角「开发者模式」
+5. 点击「加载已解压的扩展程序」，选择解压后的目录
 
 ## 使用方法
 
